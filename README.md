@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Vikas
 
-<!--
-**vikpdy/vikpdy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer (full stack) with 9+ years building web and mobile apps. I currently build **ECMS**, OmniCard's corporate expense and prepaid-card platform.
 
-Here are some ideas to get you started:
+### What I work on
+- Angular 20 apps with Signals, standalone components and RxJS
+- Node.js / Express APIs on MySQL, MongoDB and Redis
+- Web apps shipped as Android and iOS apps with Capacitor
+- Reporting at scale: templates, schedulers, Excel/CSV/PDF exports
+- Testing with Playwright, and AI-assisted workflows with Claude Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech
+Angular · React · Next.js · TypeScript · Node.js · Express · MySQL · MongoDB · Redis · Socket.IO · Capacitor · AWS · Playwright
+
+### Find me
+[LinkedIn](https://www.linkedin.com/in/vikas-pandey-3a14934b) · vkspandey13@gmail.com
